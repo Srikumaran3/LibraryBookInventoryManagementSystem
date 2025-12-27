@@ -1,0 +1,21 @@
+package com.examly.springapp.service;
+
+import java.util.List;
+import com.examly.springapp.model.Product;
+
+public interface ProductService {
+
+    Product addProduct(Product product);
+
+    List<Product> getAllProducts();
+
+    Product getProductById(Long id);
+
+    Product updateProduct(Long id, Product product);
+
+    List<Product> getProductsByCategoryId(int categoryId);
+
+    Product getProductByName(String productName);
+
+    List<Product> getProductsByCategoryName(String categoryName);
+}
